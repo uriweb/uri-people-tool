@@ -51,22 +51,17 @@ $misc = implode(' <br> ', $misc);
 				</figure>
 			<?php endif; ?>
 
-			<?php 
-			$pname = get_the_title();
-			// check for degree credentials 
-			if ($args['credentials']) {
-				$pname .= ', ';
-				$pname .= get_field('peoplecredentials');
-			}
-			?>
 
 			<?php if ($args['link'] === TRUE): ?>
-				<h3 class="p-name"><a href="<?php the_permalink() ?>"><?php echo $pname; ?></a></h3>
+				<h3 class="p-name"><a href="<?php the_permalink() ?>"><?php the_title(); ?></a></h3>
 			<?php else: ?>
-				<h3 class="p-name"><?php echo $pname; ?></h3>
-			<?php endif; ?>
+				<h3 class="p-name"><?php the_title(); ?></h3>
+			<?php endif;
 
-
+			// check for degree credentials 
+			if ($args['credentials']) { ?>
+				<p class="people-credentials"><?php the_field('peoplecredentials'); ?></p>
+			<?php } ?>
 		</div>
 	</header>
 	<div class="inside">
