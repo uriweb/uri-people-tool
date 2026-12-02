@@ -58,13 +58,14 @@ $misc = implode(' <br> ', $misc);
 				<h3 class="p-name"><?php the_title(); ?></h3>
 			<?php endif;
 
-			// check for degree credentials 
-			if ($args['credentials']) { ?>
-				<p class="people-credentials"><?php the_field('peoplecredentials'); ?></p>
-			<?php } ?>
+			?>
 		</div>
 	</header>
 	<div class="inside">
+
+		<?php if ($args['credentials']) { ?>
+			<p class="people-credentials"><?php the_field('peoplecredentials'); ?></p>
+		<?php } ?>
 
 		<p class="people-title p-job-title"><?php the_field('peopletitle'); ?></p>
 
