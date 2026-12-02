@@ -33,10 +33,10 @@ if(function_exists('register_field_group')) {
 				'order_no' => '-2',
 			),
 			array (
-				'label' => 'Degree Credentials',
+				'label' => 'Credentials',
 				'name' => 'peoplecredentials',
 				'type' => 'text',
-				'instructions' => 'This field will display with the person\'s name.',
+				'instructions' => 'Use this field to list non-degree credentials (i.e. professional certifications and credentials, licensures, etc.)',
 				'required' => '0',
 				'default_value' => '',
 				'formatting' => 'none',
