@@ -267,3 +267,6 @@ require_once dirname(__FILE__) . '/inc/uri-people-templating.php';
 
 // include the block editor files
 require_once dirname(__FILE__) . '/inc/blocks/blocks.php';
+
+// include the site settings
+require_once dirname(__FILE__) . '/inc/uri-people-settings.php';
