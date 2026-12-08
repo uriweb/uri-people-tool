@@ -3,7 +3,7 @@
 Plugin Name: URI People Tool
 Plugin URI: 
 Description: Create custom people post type for WordPress Department Sites
-Version: 1.5
+Version: 1.5.1
 Author: URI Web Communications
 Author URI: 
 */
@@ -37,6 +37,7 @@ function uri_people_tool_shortcode($attributes, $content, $shortcode) {
 			'posts_per_page' => 200,
 			'thumbnail' => '',
 			'link' => TRUE, // link to the people post
+			'credentials' => TRUE, // display the person's credentials / degrees
 			'email' => TRUE, // display the person's email
 			'phone' => TRUE, // display the person's phone
 			'department' => TRUE, // display the person's phone
@@ -266,3 +267,6 @@ require_once dirname(__FILE__) . '/inc/uri-people-templating.php';
 
 // include the block editor files
 require_once dirname(__FILE__) . '/inc/blocks/blocks.php';
+
+// include the site settings
+require_once dirname(__FILE__) . '/inc/uri-people-settings.php';
